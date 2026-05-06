@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+presidio-analyzer
+presidio-anonymizer
+spacy
+pymupdf
+pandas
+openpyxl
+reportlab
+python-docx

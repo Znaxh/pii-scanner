@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/components/ExportButtons.tsx","./src/components/FileUpload.tsx","./src/components/ResultsDashboard.tsx","./src/components/ScanProgress.tsx","./src/components/ViolationCard.tsx"],"version":"5.9.3"}
